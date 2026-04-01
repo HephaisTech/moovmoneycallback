@@ -16,7 +16,7 @@ app.use(
 defaultRouter.all('/v1/payment/moovtg/notify', async (req, res, next) => {
     console.log(req.query);
     return res.status(200).json({
-        params: req.body,
+        params: req.query,
         code: 0,
         message: 'success'
     })
